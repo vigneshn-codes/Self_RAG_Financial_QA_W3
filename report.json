@@ -1,0 +1,308 @@
+[
+    {
+      "company": "TechNova Corp",
+      "period": "Q4 2025",
+      "financial_highlights": [
+        {"metric": "Total Revenue", "value": "$4.2B", "growth": "12% YoY"},
+        {"metric": "Net Income", "value": "$850M", "growth": "8% YoY"},
+        {"metric": "Operating Margin", "value": "24%", "growth": "-2% YoY"},
+        {"metric": "R&D Expenditure", "value": "$1.1B", "growth": "15% YoY"}
+      ],
+      "segment_performance": {
+        "Cloud Services": "$2.1B",
+        "Hardware": "$1.5B",
+        "AI Solutions": "$600M"
+      }
+    },
+    {
+      "company": "HealthPlus Biotech",
+      "period": "Q3 2025",
+      "financial_highlights": [
+        {"metric": "Total Revenue", "value": "$1.8B", "growth": "22% YoY"},
+        {"metric": "Net Income", "value": "$320M", "growth": "35% YoY"},
+        {"metric": "Gross Margin", "value": "68%", "growth": "+3% YoY"},
+        {"metric": "Clinical Trial Spend", "value": "$450M", "growth": "40% YoY"}
+      ],
+      "segment_performance": {
+        "Oncology Drugs": "$950M",
+        "Immunotherapy": "$520M",
+        "Diagnostics": "$330M"
+      }
+    },
+    {
+      "company": "GreenVolt Energy",
+      "period": "Q2 2025",
+      "financial_highlights": [
+        {"metric": "Total Revenue", "value": "$3.1B", "growth": "18% YoY"},
+        {"metric": "Net Income", "value": "$410M", "growth": "5% YoY"},
+        {"metric": "EBITDA Margin", "value": "31%", "growth": "-1% YoY"},
+        {"metric": "CapEx Investment", "value": "$920M", "growth": "25% YoY"}
+      ],
+      "segment_performance": {
+        "Solar Farms": "$1.4B",
+        "Wind Energy": "$1.1B",
+        "Battery Storage": "$600M"
+      }
+    },
+    {
+      "company": "FinTrust Bank",
+      "period": "Q1 2025",
+      "financial_highlights": [
+        {"metric": "Total Revenue", "value": "$5.7B", "growth": "7% YoY"},
+        {"metric": "Net Interest Income", "value": "$3.9B", "growth": "9% YoY"},
+        {"metric": "Return on Equity", "value": "14.2%", "growth": "+0.8% YoY"},
+        {"metric": "Loan Loss Provision", "value": "$280M", "growth": "-12% YoY"}
+      ],
+      "segment_performance": {
+        "Consumer Banking": "$2.3B",
+        "Commercial Lending": "$2.1B",
+        "Wealth Management": "$1.3B"
+      }
+    },
+    {
+      "company": "RetailMax Inc",
+      "period": "Q4 2024",
+      "financial_highlights": [
+        {"metric": "Total Revenue", "value": "$12.4B", "growth": "4% YoY"},
+        {"metric": "Net Income", "value": "$680M", "growth": "-3% YoY"},
+        {"metric": "Same-Store Sales Growth", "value": "2.1%", "growth": "-0.5% YoY"},
+        {"metric": "E-commerce Revenue", "value": "$3.8B", "growth": "18% YoY"}
+      ],
+      "segment_performance": {
+        "Grocery": "$5.2B",
+        "Apparel": "$3.9B",
+        "Electronics": "$2.1B",
+        "Home Goods": "$1.2B"
+      }
+    },
+    {
+      "company": "AutoDrive Motors",
+      "period": "Q3 2025",
+      "financial_highlights": [
+        {"metric": "Total Revenue", "value": "$28.5B", "growth": "11% YoY"},
+        {"metric": "Net Income", "value": "$2.1B", "growth": "15% YoY"},
+        {"metric": "Vehicle Deliveries", "value": "1.2M units", "growth": "9% YoY"},
+        {"metric": "EV Segment Revenue", "value": "$9.4B", "growth": "45% YoY"}
+      ],
+      "segment_performance": {
+        "Electric Vehicles": "$9.4B",
+        "Traditional SUVs": "$11.2B",
+        "Autonomous Tech": "$4.1B",
+        "Financial Services": "$3.8B"
+      }
+    },
+    {
+      "company": "CloudNest Systems",
+      "period": "Q2 2025",
+      "financial_highlights": [
+        {"metric": "Total Revenue", "value": "$2.9B", "growth": "28% YoY"},
+        {"metric": "ARR (Annual Recurring Revenue)", "value": "$10.2B", "growth": "31% YoY"},
+        {"metric": "Gross Margin", "value": "74%", "growth": "+2% YoY"},
+        {"metric": "Free Cash Flow", "value": "$620M", "growth": "42% YoY"}
+      ],
+      "segment_performance": {
+        "Enterprise SaaS": "$1.8B",
+        "Developer Tools": "$720M",
+        "Security Suite": "$380M"
+      }
+    },
+    {
+      "company": "MediCare Solutions",
+      "period": "Q1 2025",
+      "financial_highlights": [
+        {"metric": "Total Revenue", "value": "$6.3B", "growth": "9% YoY"},
+        {"metric": "Medical Loss Ratio", "value": "84.2%", "growth": "-0.7% YoY"},
+        {"metric": "Member Growth", "value": "2.1M", "growth": "6% YoY"},
+        {"metric": "Operating Income", "value": "$510M", "growth": "14% YoY"}
+      ],
+      "segment_performance": {
+        "Individual Plans": "$2.4B",
+        "Employer Groups": "$2.9B",
+        "Medicare Advantage": "$1.0B"
+      }
+    },
+    {
+      "company": "AgriGrow Technologies",
+      "period": "Q4 2024",
+      "financial_highlights": [
+        {"metric": "Total Revenue", "value": "$1.4B", "growth": "16% YoY"},
+        {"metric": "Net Income", "value": "$195M", "growth": "21% YoY"},
+        {"metric": "R&D as % of Revenue", "value": "12%", "growth": "+1% YoY"},
+        {"metric": "International Revenue", "value": "$520M", "growth": "33% YoY"}
+      ],
+      "segment_performance": {
+        "Precision Farming": "$680M",
+        "Seed Technology": "$420M",
+        "Agri-Analytics": "$300M"
+      }
+    },
+    {
+      "company": "StreamFlix Media",
+      "period": "Q3 2025",
+      "financial_highlights": [
+        {"metric": "Total Revenue", "value": "$8.1B", "growth": "13% YoY"},
+        {"metric": "Global Subscribers", "value": "245M", "growth": "8% QoQ"},
+        {"metric": "Average Revenue Per User", "value": "$11.20", "growth": "5% YoY"},
+        {"metric": "Content Investment", "value": "$4.3B", "growth": "19% YoY"}
+      ],
+      "segment_performance": {
+        "North America": "$3.9B",
+        "EMEA": "$2.4B",
+        "APAC": "$1.3B",
+        "LATAM": "$500M"
+      }
+    },
+    {
+      "company": "BuildRight Construction",
+      "period": "Q2 2025",
+      "financial_highlights": [
+        {"metric": "Total Revenue", "value": "$4.7B", "growth": "6% YoY"},
+        {"metric": "Backlog Value", "value": "$18.2B", "growth": "11% YoY"},
+        {"metric": "Operating Margin", "value": "9.4%", "growth": "+0.3% YoY"},
+        {"metric": "Safety Incident Rate", "value": "1.2 per 200K hrs", "growth": "-15% YoY"}
+      ],
+      "segment_performance": {
+        "Commercial Projects": "$2.1B",
+        "Infrastructure": "$1.8B",
+        "Residential": "$800M"
+      }
+    },
+    {
+      "company": "PharmaZen Labs",
+      "period": "Q1 2025",
+      "financial_highlights": [
+        {"metric": "Total Revenue", "value": "$7.8B", "growth": "10% YoY"},
+        {"metric": "R&D Expense", "value": "$2.4B", "growth": "14% YoY"},
+        {"metric": "FDA Approvals", "value": "3 new drugs", "growth": "+1 YoY"},
+        {"metric": "Gross Margin", "value": "79%", "growth": "+1.5% YoY"}
+      ],
+      "segment_performance": {
+        "Oncology": "$3.2B",
+        "Cardiology": "$2.1B",
+        "Neurology": "$1.5B",
+        "Vaccines": "$1.0B"
+      }
+    },
+    {
+      "company": "LogiChain Global",
+      "period": "Q4 2024",
+      "financial_highlights": [
+        {"metric": "Total Revenue", "value": "$9.3B", "growth": "14% YoY"},
+        {"metric": "Operating Income", "value": "$1.1B", "growth": "19% YoY"},
+        {"metric": "Volume Shipped", "value": "42M TEUs", "growth": "11% YoY"},
+        {"metric": "Fuel Efficiency Gain", "value": "6.2%", "growth": "+1.1% YoY"}
+      ],
+      "segment_performance": {
+        "Ocean Freight": "$4.8B",
+        "Air Cargo": "$2.3B",
+        "Last-Mile Delivery": "$1.5B",
+        "Warehousing": "$700M"
+      }
+    },
+    {
+      "company": "EduTech Innovations",
+      "period": "Q3 2025",
+      "financial_highlights": [
+        {"metric": "Total Revenue", "value": "$1.1B", "growth": "34% YoY"},
+        {"metric": "Active Learners", "value": "18.5M", "growth": "29% YoY"},
+        {"metric": "Enterprise Contracts", "value": "$420M", "growth": "51% YoY"},
+        {"metric": "Gross Margin", "value": "65%", "growth": "+4% YoY"}
+      ],
+      "segment_performance": {
+        "K-12 Platform": "$480M",
+        "Higher Ed Solutions": "$390M",
+        "Corporate Training": "$230M"
+      }
+    },
+    {
+      "company": "CyberShield Security",
+      "period": "Q2 2025",
+      "financial_highlights": [
+        {"metric": "Total Revenue", "value": "$2.3B", "growth": "26% YoY"},
+        {"metric": "ARR", "value": "$7.8B", "growth": "30% YoY"},
+        {"metric": "Net Retention Rate", "value": "124%", "growth": "+3% YoY"},
+        {"metric": "Threats Blocked", "value": "2.1B daily", "growth": "41% YoY"}
+      ],
+      "segment_performance": {
+        "Endpoint Protection": "$980M",
+        "Cloud Security": "$760M",
+        "Identity Management": "$390M",
+        "Managed Services": "$170M"
+      }
+    },
+    {
+      "company": "FoodFresh Distributors",
+      "period": "Q1 2025",
+      "financial_highlights": [
+        {"metric": "Total Revenue", "value": "$5.6B", "growth": "8% YoY"},
+        {"metric": "Gross Margin", "value": "22.4%", "growth": "-0.3% YoY"},
+        {"metric": "Same-Store Volume", "value": "+3.1%", "growth": "+0.4% YoY"},
+        {"metric": "Waste Reduction", "value": "14%", "growth": "+2% YoY"}
+      ],
+      "segment_performance": {
+        "Perishables": "$2.8B",
+        "Packaged Goods": "$1.9B",
+        "Beverages": "$900M"
+      }
+    },
+    {
+      "company": "AeroSpace Dynamics",
+      "period": "Q4 2024",
+      "financial_highlights": [
+        {"metric": "Total Revenue", "value": "$14.2B", "growth": "5% YoY"},
+        {"metric": "Defense Contracts", "value": "$8.1B", "growth": "7% YoY"},
+        {"metric": "Commercial Orders", "value": "142 aircraft", "growth": "12% YoY"},
+        {"metric": "Operating Margin", "value": "11.8%", "growth": "+0.6% YoY"}
+      ],
+      "segment_performance": {
+        "Commercial Aviation": "$6.4B",
+        "Defense Systems": "$5.9B",
+        "Space Technology": "$1.9B"
+      }
+    },
+    {
+      "company": "WealthWise Advisors",
+      "period": "Q3 2025",
+      "financial_highlights": [
+        {"metric": "Total Revenue", "value": "$3.4B", "growth": "11% YoY"},
+        {"metric": "AUM (Assets Under Management)", "value": "$420B", "growth": "14% YoY"},
+        {"metric": "Net New Assets", "value": "$18.2B", "growth": "22% YoY"},
+        {"metric": "Operating Margin", "value": "38%", "growth": "+1.2% YoY"}
+      ],
+      "segment_performance": {
+        "Institutional Services": "$1.9B",
+        "Private Wealth": "$1.1B",
+        "Digital Advisory": "$400M"
+      }
+    },
+    {
+      "company": "CleanWater Systems",
+      "period": "Q2 2025",
+      "financial_highlights": [
+        {"metric": "Total Revenue", "value": "$1.9B", "growth": "19% YoY"},
+        {"metric": "Municipal Contracts", "value": "$1.2B", "growth": "23% YoY"},
+        {"metric": "R&D Investment", "value": "$180M", "growth": "31% YoY"},
+        {"metric": "EBITDA Margin", "value": "26%", "growth": "+2% YoY"}
+      ],
+      "segment_performance": {
+        "Treatment Plants": "$920M",
+        "Filtration Tech": "$580M",
+        "Monitoring Services": "$400M"
+      }
+    },
+    {
+      "company": "GameVerse Studios",
+      "period": "Q1 2025",
+      "financial_highlights": [
+        {"metric": "Total Revenue", "value": "$2.7B", "growth": "24% YoY"},
+        {"metric": "Monthly Active Users", "value": "89M", "growth": "18% YoY"},
+        {"metric": "In-Game Purchases", "value": "$1.8B", "growth": "31% YoY"},
+        {"metric": "Operating Margin", "value": "33%", "growth": "+4% YoY"}
+      ],
+      "segment_performance": {
+        "Mobile Games": "$1.4B",
+        "Console Titles": "$820M",
+        "Esports & Live Ops": "$480M"
+      }
+    }
+  ]
